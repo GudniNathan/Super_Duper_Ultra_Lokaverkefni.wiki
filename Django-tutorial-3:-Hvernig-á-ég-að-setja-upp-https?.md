@@ -1,14 +1,7 @@
-## Hvernig set ég upp mitt eigið lén?
-Það getur verið mjög þægilegt að nota lén í staðinn fyrir hreina IP tölu. Það er líka nauðsynlegt að hafa lén fyrir HTTPS. Fyrsta skrefið er að benda léninu á ip töluna. Það er til nóg af upplýsingum á netinu til að gera þetta. DigitalOcean bíður líka upp á DNS þjónustu ókeypis með vefþjóninum. Aðalvandinn kemur þegar þú reynir að tengjast við síðuna.
-Þá færðu örugglega upp eitthvað svona:
-![502 villa](https://i.imgur.com/4f57dIT.png)
+Það tók mig heila eilífð að setja upp HTTPS. Vonandi með þessu tekur það aðeins styttri tíma fyrir þig. Þetta verðu samt svolítil kúnst að framkvæma þetta allt saman, svo lestu vel og farðu varlega. Grunnurinn sem við þurfum fyrir HTTPS er certbot. Hægt er að læra um certbot (og aðferðina sem ég ætla að ganga í gegnum hér) á [þessari síðu](https://certbot.eff.org/#ubuntuxenial-nginx). Það eru samt nokkrir hlutir sem virka ekki alveg rétt og þess vegna er ég að skrifa þetta allt saman.
 
-Til þess að laga þetta þarftu að stilla lénið þitt sem `allowed_host`. Þetta er gert inni í `settings.py` skránni. Til að gera þetta þarftu fyrst að kommenta út neðstu línuna:
-     
-    #ALLOWED_HOSTS = ip_addresses()
+Það er líka mikil hjálp í [þessu hérna](https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-ubuntu-16-04).   
 
-Í staðin seturu inn þessa línu:
 
-    ALLOWED_HOSTS = [".þittlén.is", ".annaðlén.is"]
-
-Taktu eftir því punktinum fyrir framana nafnið á léninu. Þetta gerir það að verkum að þú getur notað hvaða prefix sem er á undan léninu eins og til dæmis `www.þittlén.is` Þetta er allt inni í array svo þú getur látið eins mikið af lénum inn og þú villt. Ef þú villt geta tengst vefsíðunni með ip tölunni þá seturu bara `ALLOWED_HOSTS += ip_addresses()` í staðinn fyrir að kommenta út línuna.
+......
+læt meira inn seinna :)
