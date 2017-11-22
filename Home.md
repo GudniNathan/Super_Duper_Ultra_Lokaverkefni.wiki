@@ -1,6 +1,6 @@
 # Velkominn á wikisíðu Súper Dúper Últra Lokaverkefnisins míns!
 
-Sjálfa síðuna er hægt að skoða hér: [gng.is](https://gng.is/)
+## Sjálfa síðuna er hægt að skoða hér: [gng.is](https://gng.is/)
 
 ### todo
 - myndband
