@@ -12,7 +12,7 @@ Guðni Natan Gunnarsson
 
 Á forsíðunni getur þú síðan eytt þeim áföngum sem þú ert búinn að velja, heilli önn í einu, með því að smella á litla X hnappinn á hverri önn.
 
-Verkefnið er byggt með Django, en fleiri upplýsingar um hvernig ég gerði þetta eru [[hér|Django]]
+Verkefnið er byggt [Django](https://www.djangoproject.com/), en fleiri upplýsingar um hvernig ég gerði þetta eru [[hér|Django]]
 
 Vefsíðan keyrir á MySQL gagnagrunni sem er hægt að finna hér: <https://mysql.gng.is/phpmyadmin>
 
