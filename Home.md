@@ -18,6 +18,8 @@ Vefsíðan keyrir á MySQL gagnagrunni sem er hægt að finna hér: <https://mys
 
 Login kerfið felur lykilorð með [Argon2](https://en.wikipedia.org/wiki/Argon2) gegnum [porridge](https://github.com/thusoy/porridge) til að hafa sem minnsta hættu á því að lykilorð séu hökkuð.
 
+Áfangakort er byggt með [D3](https://d3js.org/) og [ciena-dagre-d3](https://github.com/firodj/ciena-dagre-d3).
+
 # Myndband
 Hérna er hægt að sjá myndbandið fyrir þetta verkefni:  
 <https://youtu.be/awLV5_vlI5w>
