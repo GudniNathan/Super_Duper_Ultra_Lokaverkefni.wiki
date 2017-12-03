@@ -20,6 +20,15 @@ Login kerfið felur lykilorð með [Argon2](https://en.wikipedia.org/wiki/Argon2
 
 Áfangakort er byggt með [D3](https://d3js.org/) og [ciena-dagre-d3](https://github.com/firodj/ciena-dagre-d3).
 
+# Næstu skref
+Það sem ég mundi örugglega gera næst væri að búa til síðu þar sem þú getur skoðað alla áfanga, skipt niður eftir skólum/brautum og fengið upplýsingar um þá í smáatriðum. Til dæmis:
+- Nafn
+- Einingarfjöldi
+- Einhver lýsing á áfanganum
+- Ef þú ert búinn að taka hann: Einkunn
+
+Annað sem mér fannst vanta upp á skrifaði ég um á [issues síðunni](https://github.com/GudniNatan/Super_Duper_Ultra_Lokaverkefni/issues).
+
 # Myndband
 Hérna er hægt að sjá myndbandið fyrir þetta verkefni:  
 <https://youtu.be/awLV5_vlI5w>
