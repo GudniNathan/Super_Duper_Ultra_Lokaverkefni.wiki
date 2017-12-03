@@ -1,4 +1,4 @@
-# Velkominn á wikisíðu Súper Dúper Últra Lokaverkefnisins míns!
+# Velkominn á wikisíðu Lokaverkefnisins míns, "Önnum Kafa"!
 
 ## Sjálfa síðuna er hægt að skoða hér: [gng.is](https://gng.is/)
 
